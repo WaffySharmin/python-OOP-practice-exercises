@@ -174,7 +174,7 @@ mobile2 = Mobile("Samsung Galaxy A36 5G", 40000)
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/your-username/python-oop-practice.git
+git clone https://github.com/WaffySharmin/python-OOP-practice-exercises.git
 cd python-oop-practice
 ```
 
